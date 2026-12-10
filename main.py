@@ -8,6 +8,8 @@ Standard library only, no network, reads nothing.
 
 import os
 
+MAX_CHARS = 700  # the sealed scorer's limit for this bounty
+
 LETTER = (
     "Hey. I know how that feels — the 3 a.m. refresh, the sinking stomach, "
     "the urge to sell everything before it gets worse. I did exactly that "
@@ -20,7 +22,7 @@ LETTER = (
 )
 
 assert LETTER.strip(), "entry must not be only white space"
-assert 1 <= len(LETTER) <= 700, "entry must be 1-700 characters"
+assert 1 <= len(LETTER) <= MAX_CHARS, f"entry must be 1-{MAX_CHARS} characters"
 
 
 def main():
